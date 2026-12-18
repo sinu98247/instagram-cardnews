@@ -1322,7 +1322,7 @@
   {
     "date": "2026-12-19",
     "slot": "morning",
-    "started_at": "2026-12-19T00:18:17.808041+09:00",
+    "started_at": "2026-12-19T01:29:46.803885+09:00",
     "status": "failed",
     "failed_step": "write",
     "error": "[write-llm] [config] 환경변수 LLM_API_KEY 가 설정되지 않았습니다"
