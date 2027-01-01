@@ -1654,5 +1654,13 @@
     "status": "failed",
     "failed_step": "write",
     "error": "[write-llm] [config] 환경변수 LLM_API_KEY 가 설정되지 않았습니다"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "lunch",
+    "started_at": "2027-01-01T12:46:16.543268+09:00",
+    "status": "failed",
+    "failed_step": "write",
+    "error": "[write-llm] [config] 환경변수 LLM_API_KEY 가 설정되지 않았습니다"
   }
 ]
