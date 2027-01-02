@@ -1698,7 +1698,7 @@
   {
     "date": "2027-01-03",
     "slot": "morning",
-    "started_at": "2027-01-03T00:48:26.872855+09:00",
+    "started_at": "2027-01-03T02:05:43.722936+09:00",
     "status": "failed",
     "failed_step": "write",
     "error": "[write-llm] [config] 환경변수 LLM_API_KEY 가 설정되지 않았습니다"
